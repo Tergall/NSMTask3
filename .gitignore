@@ -1,0 +1,4 @@
+*.o
+
+matmul
+matmul_neon
